@@ -17,6 +17,10 @@ const studentSchema = new mongoose.Schema({
     type: String,
     required: true
   },
+  file: {
+    type: String, // file path stored in database
+    default: ""
+  },
   createdAt: {
     type: Date,
     default: Date.now
